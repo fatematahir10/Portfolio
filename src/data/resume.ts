@@ -4,9 +4,9 @@
 export const profile = {
   name: "Fatima Ali",
   role: "C# / .NET Desktop Engineer",
-  location: "Riyadh, Saudi Arabia",
+  location: "Islamabad, Pakistan",
   email: "fatematahir96@gmail.com",
-  phone: "+966 53 078 4328",
+  phone: "+923145424384",
   years: "7",
   summary:
     "Results-driven C# / .NET developer with 7 years of experience across the full software development life cycle. I specialize in WPF and .NET Core desktop applications built on clean MVVM architecture, high-performance backend logic, and interfaces engineers actually want to use.",
